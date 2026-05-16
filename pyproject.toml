@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+authors = [
+   { name = "Silin Guo", email = "sg2628@cornell.edu"},
+]
+name = "chem7840_project"
+version = "0.0.1"
+dependencies = [
+   "numpy",
+   "matplotlib",
+   "pytest",
+   "scipy",
+]
+
+
+[tool.setuptools.packages.find]
+where = ["scr"]
+
